@@ -1,0 +1,6 @@
+# The core (fallback resolver + politeness helpers) runs on the standard library alone.
+# For real TLS/JA3 browser impersonation, install curl_cffi:
+curl_cffi>=0.7
+
+# For running the test suite:
+#   pytest>=7
